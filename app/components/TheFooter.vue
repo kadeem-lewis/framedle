@@ -36,14 +36,14 @@ const items = [
     },
   },
   {
-    srText: "framedle subreddit",
-    icon: "my-icon-reddit",
-    color: "reddit" as const,
+    srText: "Instagram page",
+    icon: "i-mdi-instagram",
+    color: "instagram" as const,
     class: "text-white",
-    to: "https://www.reddit.com/r/framedle/",
+    to: "https://www.instagram.com/framedle/",
     external: true,
     command: () => {
-      proxy.track("clicked footer button", { name: "Reddit" });
+      proxy.track("clicked footer button", { name: "Instagram" });
     },
   },
 ];

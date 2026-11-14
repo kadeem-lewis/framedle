@@ -31,7 +31,7 @@
 
   --ui-discord: oklch(0.5798 0.2086 273.97); /* blurple */
   --ui-bluesky: oklch(0.623 0.206557 255.1921); /* #0085ff */
-  --ui-reddit: oklch(0.6593 0.230058 35.2202); /* Reddit Orange */
+  --ui-instagram: oklch(62.7% 0.231 2.9); /* Furious Fuchsia */
 }
 
 .dark {

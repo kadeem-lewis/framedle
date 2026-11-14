@@ -131,7 +131,7 @@ export default defineNuxtConfig({
         "success",
         "warning",
         "error",
-        "reddit",
+        "instagram",
       ],
     },
     experimental: {

@@ -13,12 +13,6 @@ const { isDaily, mode } = useGameMode();
 const { isGameOver } = storeToRefs(useGameStateStore());
 const { gameState: state } = storeToRefs(useGameStateStore());
 
-const { validateStreak } = useStatsStore();
-
-onBeforeMount(() => {
-  validateStreak("classic");
-});
-
 useSubmission();
 
 const labelMap = {

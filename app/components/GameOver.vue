@@ -103,12 +103,12 @@ const { title: gameOverTitle, subtitle: gameOverSubtitle } =
       ]"
     >
       <template #title>
-        <p class="font-roboto text-2xl font-semibold uppercase">
+        <p class="font-roboto text-xl font-semibold uppercase">
           {{ gameOverTitle }}
         </p>
       </template>
       <template #description>
-        <p class="font-roboto text-lg font-semibold text-toned uppercase">
+        <p class="font-roboto text-base font-semibold text-toned uppercase">
           {{ gameOverSubtitle }}
         </p>
       </template>

@@ -14,6 +14,17 @@ useSeoMeta({
 
 const versions = [
   {
+    title: "1.12.0",
+    date: "2026-12-14",
+    content: `
+### Changes
+
+- Added Brysko to the game
+- Added Kullervo Prime to the game
+    `,
+    badge: "v1.12.0",
+  },
+  {
     title: "1.11.0",
     date: "2026-11-04",
     content: `

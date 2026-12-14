@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.12.0 - December 14th, 2026
+
+### Changes 
+
+- Added Brysko to the game
+- Added Kullervo Prime to the game
+
 ## v1.11.0 - November 4th, 2026
 
 ### Changes

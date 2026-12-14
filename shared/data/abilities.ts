@@ -80,6 +80,26 @@ export const abilities = {
     belongsTo: "Baruuk",
     image: "abilities/serene-storm.png",
   },
+  "Deadman's Hand": {
+    name: "Deadman's Hand",
+    belongsTo: "Brysko",
+    image: "abilities/deadman's-hand.png",
+  },
+  Takedown: {
+    name: "Takedown",
+    belongsTo: "Brysko",
+    image: "abilities/takedown.png",
+  },
+  "Blood Gambit": {
+    name: "Blood Gambit",
+    belongsTo: "Brysko",
+    image: "abilities/blood-gambit.png",
+  },
+  Corecracker: {
+    name: "Corecracker",
+    belongsTo: "Brysko",
+    image: "abilities/corecracker.png",
+  },
   "Razor Gyre": {
     name: "Razor Gyre",
     belongsTo: "Caliban",
